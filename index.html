@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Женский йога-ретрит на Гоа | Перезагрузка и встреча с собой</title>
+  <meta name="description" content="Тотальное восстановление, перезагрузка и возможность встретиться с собой настоящей. Женский йога-тур на Гоа с ноября 2026 по март 2027. Авторы: Альберта и Ната.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='none' stroke='%23d4a843' stroke-width='4'/><circle cx='50' cy='50' r='8' fill='%23d4a843'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div class="grain"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo" data-goto="0">
+        <span>GOA</span><span class="logo-sub">RETREAT</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#concept" data-goto="1">Концепция</a>
+        <a href="#program" data-goto="2">Программа</a>
+        <a href="#authors" data-goto="3">Авторы</a>
+        <a href="#reviews" data-goto="4">Отзывы</a>
+        <a href="#booking" data-goto="5">Бронь</a>
+      </div>
+      <a href="https://unityspirit.github.io/goa-retreat-en/" class="lang-switch">EN</a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#concept" data-goto="1">Концепция</a>
+    <a href="#program" data-goto="2">Программа</a>
+    <a href="#authors" data-goto="3">Авторы</a>
+    <a href="#reviews" data-goto="4">Отзывы</a>
+    <a href="#booking" data-goto="5">Бронь</a>
+    <a href="https://unityspirit.github.io/goa-retreat-en/" class="lang-switch-mob">EN</a>
+  </div>
+
+  <main id="ui">
+
+    <!-- SECTION 0: HERO -->
+    <section class="scene active" id="hero" data-index="0">
+      <div class="scene-inner">
+        <p class="eyebrow reveal">Женский ретрит · Гоа · 2026–2027</p>
+        <h1 class="headline reveal">Тотальная<br><em>перезагрузка</em></h1>
+        <p class="sub reveal">Встреча с собой настоящей на берегу океана</p>
+        <div class="hero-btns reveal">
+          <a href="#booking" class="btn-gold" data-goto="5">Забронировать место</a>
+          <a href="#program" class="btn-ghost" data-goto="2">Что включено ↓</a>
+        </div>
+        <div class="scroll-hint reveal">
+          <span class="scroll-dot"></span>
+          <span>Прокрути вниз</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: CONCEPT -->
+    <section class="scene" id="concept" data-index="1">
+      <div class="scene-inner layout-2col">
+        <div class="col-text">
+          <p class="eyebrow reveal">Концепция</p>
+          <h2 class="headline reveal">Вернись к своей<br><em>истинной сути</em></h2>
+          <p class="body-text reveal">Этот тур создан для тех, кто устал от городского шума и хочет наконец услышать себя. Не просто отдых — это глубокая трансформация в безопасном женском пространстве у берега Индийского океана.</p>
+          <div class="dates-card reveal">
+            <div class="dates-item">
+              <span class="dates-label">Сезон заездов</span>
+              <span class="dates-val">Ноябрь 2026 — Март 2027</span>
+            </div>
+            <div class="dates-item">
+              <span class="dates-label">Формат</span>
+              <span class="dates-val">Женский ретрит · Малая группа</span>
+            </div>
+            <div class="dates-item">
+              <span class="dates-label">Локация</span>
+              <span class="dates-val">Гоа, Индия 🇮🇳</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-visual">
+          <div class="floating-card reveal">
+            <div class="fc-icon">🌊</div>
+            <p>«Ты уедешь отдохнуть. А вернёшься — другим человеком.»</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PROGRAM -->
+    <section class="scene" id="program" data-index="2">
+      <div class="scene-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Программа тура</p>
+          <h2 class="headline">Всё, что вас ждёт</h2>
+          <p class="price-tag">69 900 ₽ &nbsp;/&nbsp; $899</p>
+        </div>
+        <div class="grid-6">
+          <div class="card reveal" style="--d:.05s">
+            <div class="card-icon">🏖️</div>
+            <h3>Проживание</h3>
+            <p>Вилла у океана с завтраками — уютно, красиво и вдохновляюще</p>
+          </div>
+          <div class="card reveal" style="--d:.1s">
+            <div class="card-icon">🧘‍♀️</div>
+            <h3>Йога каждое утро</h3>
+            <p>Практика с видом на бескрайний океан при восходе солнца</p>
+          </div>
+          <div class="card reveal" style="--d:.15s">
+            <div class="card-icon">🎯</div>
+            <h3>Практики целей</h3>
+            <p>Глубокая работа с истинными ценностями, уверенностью и смыслами</p>
+          </div>
+          <div class="card reveal" style="--d:.2s">
+            <div class="card-icon">✨</div>
+            <h3>Аюрведическое SPA</h3>
+            <p>Оздоровительные масла, исцеляющий массаж, полное расслабление тела</p>
+          </div>
+          <div class="card reveal" style="--d:.25s">
+            <div class="card-icon">🔔</div>
+            <h3>Поющие чаши</h3>
+            <p>Медитация и исцеление звуком — вибрации, восстанавливающие нервную систему</p>
+          </div>
+          <div class="card reveal" style="--d:.3s">
+            <div class="card-icon">🛫</div>
+            <h3>Трансфер + Экскурсии</h3>
+            <p>Полное сопровождение, нейрографика, стиль, фотосессия и подарки</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: AUTHORS -->
+    <section class="scene" id="authors" data-index="3">
+      <div class="scene-inner layout-2col reverse">
+        <div class="col-visual">
+          <div class="authors-block reveal">
+            <div class="author-badge">
+              <div class="badge-icon">👑</div>
+              <span>@albertashirani</span>
+            </div>
+            <div class="author-badge">
+              <div class="badge-icon">🌿</div>
+              <span>@nata_yoga26</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-text">
+          <p class="eyebrow reveal">Наши проводники</p>
+          <h2 class="headline reveal">Альберта<br><em>и Ната</em></h2>
+          <p class="body-text reveal">Мы сами прошли путь трансформации и знаем, как сложно найти себя среди ежедневного хаоса. Объединив практики йоги, психологии, аюрведы и стиля жизни, мы создали пространство, где каждая женщина может почувствовать себя собой.</p>
+          <p class="body-text reveal" style="margin-top:0">Наша миссия — помочь тебе вернуться к себе настоящей.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: REVIEWS -->
+    <section class="scene" id="reviews" data-index="4">
+      <div class="scene-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Истории трансформаций</p>
+          <h2 class="headline">Что говорят<br><em>участницы</em></h2>
+        </div>
+        <div class="reviews-grid">
+          <div class="review reveal" style="--d:.05s">
+            <div class="quote">"</div>
+            <p>«Это была не просто поездка — это лучшая инвестиция в себя за всю мою жизнь. Уехала уставшей менеджером, вернулась собой.»</p>
+            <div class="reviewer">— Анна, 34 · Москва</div>
+          </div>
+          <div class="review reveal" style="--d:.15s">
+            <div class="quote">"</div>
+            <p>«Поющие чаши на фоне океана — это невозможно описать словами. Я наконец-то поняла, чего хочу от жизни. Альберта и Ната — невероятные наставники.»</p>
+            <div class="reviewer">— Елена, 42 · Санкт-Петербург</div>
+          </div>
+          <div class="review reveal" style="--d:.25s">
+            <div class="quote">"</div>
+            <p>«За 10 дней я сделала то, что не могла сделать за 3 года в терапии. Гоа, женское комьюнити, йога — это магия, которую нельзя объяснить, нужно прожить.»</p>
+            <div class="reviewer">— Мария, 29 · Алматы</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: BOOKING -->
+    <section class="scene" id="booking" data-index="5">
+      <div class="scene-inner center-content">
+        <p class="eyebrow reveal">Забронировать место</p>
+        <h2 class="headline reveal">Сделай шаг<br><em>к себе сегодня</em></h2>
+        <p class="body-text reveal">Количество мест строго ограничено для сохранения тёплой камерной атмосферы. Не упусти свой шанс.</p>
+        <div class="price-block reveal">
+          <span class="price-main">69 900 ₽</span>
+          <span class="price-divider">/</span>
+          <span class="price-usd">$899</span>
+        </div>
+        <div class="contacts-wrap reveal">
+          <a href="tel:+79682680797" class="contact-card">
+            <span class="cc-name">Альберта</span>
+            <span class="cc-num">+7 (968) 268-07-97</span>
+          </a>
+          <a href="tel:+79614671667" class="contact-card">
+            <span class="cc-name">Ната</span>
+            <span class="cc-num">+7 (961) 467-16-67</span>
+          </a>
+        </div>
+        <div class="cta-buttons reveal">
+          <a href="https://wa.me/79682680797?text=%D0%93%D0%9E%D0%90%20%E2%80%94%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE" class="btn-gold" target="_blank" rel="noopener">💬 Написать Альберте</a>
+          <a href="https://wa.me/79614671667?text=%D0%93%D0%9E%D0%90%20%E2%80%94%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE" class="btn-ghost" target="_blank" rel="noopener">💬 Написать Нате</a>
+        </div>
+        <p class="footer-note reveal">© 2026 Goa Retreat · @albertashirani · @nata_yoga26</p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-logo">GOA<br>RETREAT</div>
+      <div class="loader-bar-wrap"><div class="loader-bar" id="loader-bar"></div></div>
+      <p class="loader-txt" id="loader-txt">Загружаем пространство...</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
